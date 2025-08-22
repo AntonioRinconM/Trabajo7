@@ -1,0 +1,14 @@
+C:\Users\Antonio\source\repos\Trabajo7\Trabajo7\bin\Debug\net8.0\Trabajo7.exe
+C:\Users\Antonio\source\repos\Trabajo7\Trabajo7\bin\Debug\net8.0\Trabajo7.deps.json
+C:\Users\Antonio\source\repos\Trabajo7\Trabajo7\bin\Debug\net8.0\Trabajo7.runtimeconfig.json
+C:\Users\Antonio\source\repos\Trabajo7\Trabajo7\bin\Debug\net8.0\Trabajo7.dll
+C:\Users\Antonio\source\repos\Trabajo7\Trabajo7\bin\Debug\net8.0\Trabajo7.pdb
+C:\Users\Antonio\source\repos\Trabajo7\Trabajo7\obj\Debug\net8.0\Trabajo7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Antonio\source\repos\Trabajo7\Trabajo7\obj\Debug\net8.0\Trabajo7.AssemblyInfoInputs.cache
+C:\Users\Antonio\source\repos\Trabajo7\Trabajo7\obj\Debug\net8.0\Trabajo7.AssemblyInfo.cs
+C:\Users\Antonio\source\repos\Trabajo7\Trabajo7\obj\Debug\net8.0\Trabajo7.csproj.CoreCompileInputs.cache
+C:\Users\Antonio\source\repos\Trabajo7\Trabajo7\obj\Debug\net8.0\Trabajo7.dll
+C:\Users\Antonio\source\repos\Trabajo7\Trabajo7\obj\Debug\net8.0\refint\Trabajo7.dll
+C:\Users\Antonio\source\repos\Trabajo7\Trabajo7\obj\Debug\net8.0\Trabajo7.pdb
+C:\Users\Antonio\source\repos\Trabajo7\Trabajo7\obj\Debug\net8.0\Trabajo7.genruntimeconfig.cache
+C:\Users\Antonio\source\repos\Trabajo7\Trabajo7\obj\Debug\net8.0\ref\Trabajo7.dll
